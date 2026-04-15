@@ -1,72 +1,72 @@
 [
     {
-        "timestamp": "20:04:48",
-        "date": "2026-01-27",
-        "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "def check_number(n):\nprint(\"Checking number\")\n\n    if n > 0:\n        print(\"Positive\")\n    else:\n   ..."
+        "timestamp": "12:43:19",
+        "date": "2026-04-15",
+        "language": "JavaScript",
+        "quality_grade": "N/A",
+        "code_snippet": "```javascript\nconst axios = require(\"axios\")\n\nconst API_KEY = \"js_FAKE_KEY_000111\" // Hardcoded API ..."
     },
     {
-        "timestamp": "20:01:26",
-        "date": "2026-01-27",
-        "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "def check_number(n):\nprint(\"Checking number\")\n\n    if n > 0:\n        print(\"Positive\")\n    else:\n   ..."
+        "timestamp": "12:42:11",
+        "date": "2026-04-15",
+        "language": "JavaScript",
+        "quality_grade": "N/A",
+        "code_snippet": "```javascript\nconst axios = require(\"axios\");\n\n// Fake hardcoded API key\nconst API_KEY = \"js_test_FA..."
     },
     {
-        "timestamp": "19:39:45",
-        "date": "2026-01-27",
-        "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "import math  # unused import\n\nx = 5\ny = 10  # unused variable\n\ndef multiply(a, b):\n    result = a * ..."
+        "timestamp": "12:39:27",
+        "date": "2026-04-15",
+        "language": "Go",
+        "quality_grade": "N/A",
+        "code_snippet": "```go\npackage main\n\nimport (\n\t\"fmt\"\n\t\"io/ioutil\"\n\t\"net/http\"\n)\n\nvar API_KEY = \"go_test_FAKE_KEY_789X..."
     },
     {
-        "timestamp": "18:42:07",
-        "date": "2026-01-27",
-        "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "import math  # unused import\n\nx = 5\ny = 10  # unused variable\n\ndef multiply(a, b):\n    result = a * ..."
+        "timestamp": "12:37:30",
+        "date": "2026-04-15",
+        "language": "JavaScript",
+        "quality_grade": "N/A",
+        "code_snippet": "```javascript\nconst express = require(\"express\");\nconst axios = require(\"axios\");\n\nconst app = expre..."
     },
     {
-        "timestamp": "19:36:09",
-        "date": "2026-01-25",
+        "timestamp": "12:35:29",
+        "date": "2026-04-15",
         "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "import math  # unused import\n\nx = 5\ny = 10  # unused variable\n\ndef multiply(a, b):\n    result = a * ..."
+        "quality_grade": "N/A",
+        "code_snippet": "```python\nfrom flask import Flask, request\nimport requests\n\napp = Flask(__name__)\n\nAPI_KEY = \"sk_tes..."
     },
     {
-        "timestamp": "19:06:29",
-        "date": "2026-01-25",
+        "timestamp": "09:13:17",
+        "date": "2026-02-09",
         "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "import math  # unused import\n\nx = 5\ny = 10  # unused variable\n\ndef multiply(a, b):\n    result = a * ..."
+        "quality_grade": "N/A",
+        "code_snippet": "def addNumbers(a, b)\n    result = a + b\n    return result\n\nx = 10\ny = \"20\"\n\nprint(\"Sum is: \" + addNu..."
     },
     {
-        "timestamp": "18:42:46",
-        "date": "2026-01-21",
+        "timestamp": "08:59:34",
+        "date": "2026-02-09",
         "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "ef add_numbers(a, b)\n    result = a + b\n    return result\n\nx = 5\ny = \"10\"\n\nsum = add_numbers(x, y)\np..."
+        "quality_grade": "N/A",
+        "code_snippet": "def addNumbers(a, b)\n    result = a + b\n    return result\n\nx = 10\ny = \"20\"\n\nprint(\"Sum is: \" + addNu..."
     },
     {
-        "timestamp": "18:39:25",
-        "date": "2026-01-21",
+        "timestamp": "08:18:26",
+        "date": "2026-02-09",
         "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "ef add_numbers(a, b)\n    result = a + b\n    return result\n\nx = 5\ny = \"10\"\n\nsum = add_numbers(x, y)\np..."
+        "quality_grade": "N/A",
+        "code_snippet": "def addNumbers(a, b)\n    result = a + b\n    return result\n\nx = 10\ny = \"20\"\n\nprint(\"Sum is: \" + addNu..."
     },
     {
-        "timestamp": "18:35:09",
-        "date": "2026-01-21",
+        "timestamp": "07:43:26",
+        "date": "2026-02-09",
         "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "ef add_numbers(a, b)\n    result = a + b\n    return result\n\nx = 5\ny = \"10\"\n\nsum = add_numbers(x, y)\np..."
+        "quality_grade": "N/A",
+        "code_snippet": "def addNumbers(a, b)\n    result = a + b\n    return result\n\nx = 10\ny = \"20\"\n\nprint(\"Sum is: \" + addNu..."
     },
     {
-        "timestamp": "18:29:08",
-        "date": "2026-01-21",
+        "timestamp": "18:55:39",
+        "date": "2026-02-08",
         "language": "Python",
-        "quality_grade": "8/10",
-        "code_snippet": "import os\nimport sys \n\ndef calculate_sum(a, b):\n    result = a + b\n    unused_var = 10\n    return re..."
+        "quality_grade": "N/A",
+        "code_snippet": "def calculate_average(numbers)\n    total = 0\n\n    for i in range(len(number)):   # \u274c wrong variable ..."
     }
 ]

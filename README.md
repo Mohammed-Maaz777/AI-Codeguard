@@ -17,13 +17,8 @@ An intelligent, AI-powered code analysis tool designed to help developers write 
 *   Python 3.8+
 *   A Hugging Face Account & Access Token
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/PratikHarkare06/AI-Code-Reviewier.git
-cd AI-Code-Reviewier
-```
 
-### 2. Create a Virtual Environment (Optional but Recommended)
+### 1. Create a Virtual Environment (Optional but Recommended)
 ```bash
 python -m venv venv
 # On Windows:
@@ -49,7 +44,6 @@ Run the Streamlit application:
 ```bash
 streamlit run app.py
 ```
-Open your browser at `http://localhost:8501`.
 
 1.  **Paste Code**: Enter your code into the editor on the left.
 2.  **Run Analysis**: Click the **⚡ Run Analysis** button.
@@ -76,10 +70,3 @@ Open your browser at `http://localhost:8501`.
 *   **Model**: Qwen/Qwen2.5-7B-Instruct
 *   **Static Analysis**: Python `ast` module
 *   **Utils**: `difflib` for diffs, `dotenv` for config
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
----
-Made with ❤️ by Pratik
